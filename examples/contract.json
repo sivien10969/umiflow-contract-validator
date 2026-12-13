@@ -1,0 +1,1 @@
+{"additionalProperties":false,"fields":{"compliance_status":{"enum":["approved","needs_review","rejected"],"required":true,"type":"string"},"confidence":{"maximum":1,"minimum":0,"required":true,"type":"number"},"sku":{"pattern":"^[A-Z0-9-]+$","required":true,"type":"string"},"title":{"maxLength":180,"required":true,"type":"string"}}}
